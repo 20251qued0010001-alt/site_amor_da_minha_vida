@@ -1,0 +1,185 @@
+body {
+  font-family: 'Libre Baskerville', serif;
+}
+
+.hero h1,
+h2 {
+  font-family: 'Playfair Display', serif;
+}
+
+/* Tela inicial */
+.start-screen {
+  position: fixed;
+  width: 100%;
+  height: 100vh;
+  background: linear-gradient(120deg, #4B0082, #228B22);
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  color: white;
+  cursor: pointer;
+  z-index: 10;
+}
+
+.start-screen h1 {
+  font-size: 40px;
+  margin-bottom: 10px;
+}
+
+/* Conteúdo escondido */
+.conteudo {
+  display: none;
+}
+
+/* Seções */
+section {
+  padding: 80px 20px;
+  text-align: center;
+}
+
+/* Hero */
+.hero {
+  height: 100vh;
+  background: linear-gradient(120deg, #A020F0,#9370DB);
+  color:aliceblue;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+}
+
+
+
+/* Galeria */
+.galeria {
+  display: flex;
+  justify-content: center;
+  gap: 20px;
+  margin-top: 30px;
+  flex-wrap: wrap;
+}
+
+.galeria img {
+  width: 200px;
+  height: 250px;
+  object-fit: cover;
+  border-radius: 15px;
+  transition: 0.4s;
+}
+
+.galeria img:hover {
+  transform: scale(1.1);
+}
+
+/* Mensagem */
+.mensagem {
+  background: #9932CC;
+  color: #333;
+}
+
+.mensagem p {
+  max-width: 600px;
+  margin: 20px auto;
+  line-height: 1.6;
+}
+
+/* Final */
+.final {
+  background: linear-gradient(120deg,  #9370DB);
+  color: white;
+}
+
+.final h2 {
+  font-size: 35px;
+}
+
+/* Animação */
+@keyframes aparecer {
+  from {
+    opacity: 0;
+    transform: translateY(40px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+/* Corações */
+.coracao {
+  position: fixed;
+  top: -10px;
+  font-size: 20px;
+  animation: cair linear forwards;
+}
+
+@keyframes cair {
+  to {
+    transform: translateY(100vh);
+    opacity: 0;
+  }
+}
+
+  /* TIMELINE */
+.timeline {
+  padding: 80px 20px;
+  text-align: center;
+}
+
+.linha {
+  position: relative;
+  margin-top: 40px;
+}
+
+/* linha central */
+.linha::before {
+  content: "";
+  position: absolute;
+  width: 4px;
+  height: 100%;
+  background: #4B0082;
+  left: 50%;
+  transform: translateX(-50%);
+}
+
+/* blocos */
+.bloco {
+  width: 45%;
+  margin: 40px 0;
+  position: relative;
+}
+
+.bloco:nth-child(odd) {
+  margin-left: 0;
+}
+
+.bloco:nth-child(even) {
+  margin-left: 55%;
+}
+
+/* conteúdo */
+.bloco img {
+  width: 100%;
+  border-radius: 15px;
+}
+
+.bloco p {
+  margin-top: 10px;
+}
+
+/* bolinhas */
+.bloco::after {
+  content: "";
+  position: absolute;
+  top: 20px;
+  right: -10px;
+  width: 15px;
+  height: 15px;
+  background: #006400;
+  border-radius: 50%;
+}
+
+.bloco:nth-child(even)::after {
+  left: -10px;
+}
+

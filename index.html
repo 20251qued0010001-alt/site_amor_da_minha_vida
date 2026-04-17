@@ -1,0 +1,195 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+  <meta charset="UTF-8">
+  <title>Amor </title>
+
+<link href="https://fonts.googleapis.com/css2?family=Playfair+Display&family=Libre+Baskerville&display=swap" rel="stylesheet">
+
+<link rel="stylesheet" href="reset.css">
+  <link rel="stylesheet" href="index.css">
+</head>
+
+<body>
+
+<!-- Tela inicial -->
+<div class="start-screen" onclick="iniciar()">
+  <h1>₊˚⊹ Para o amor da minha vida₊˚⊹ </h1>
+  <p></p>
+</div>
+
+<audio id="musica" loop>
+  <source src="musica.mp3" type="audio/mpeg">
+</audio>
+
+<div class="conteudo">
+
+  <!-- CAPA -->
+  <section class="hero">
+    <h1> Eu te amo, Amor</h1>
+  </section>
+
+  <!-- TIMELINE -->
+  <section class="timeline">
+    <h2> Um pouco de tudo que aconteceu até agora..</h2>
+
+    <div class="linha">
+
+      <div class="bloco">
+        <img src="foto1.jpg">
+        <p>Primeiro dia na sua casa amor</p>
+      </div>
+
+      <div class="bloco">
+        <img src="foto2.jpg">
+        <p>Primeiro dia na minha casa amor/p>
+      </div>
+
+      <div class="bloco">
+        <img src="foto4.JPG.jpeg">
+        <p>Aqui a gente tinha ido passear no sitio</p>
+      </div>
+
+      <div class="bloco">
+        <img src="foto5.jpeg">
+        <p>Tem que registar a fotinha ne amor kkkkk</p>
+      </div>
+
+       <div class="bloco">
+        <img src="foto7.jpeg">
+        <p>A gente fofinhos</p>
+      </div>
+
+      <div class="bloco">
+        <img src="foto6.jpeg>
+        <p>Nataaalll</p>
+      </div>
+
+
+      <div class="bloco">
+        <img src="foto8.jpeg">
+        <p>Foto para o designi da nossa futura casa..</p>
+      </div>
+
+      <div class="bloco">
+        <img src="foto9.jpeg">
+        <p>Eu amoooo essa foto, meu deus que coisa mais lindinha</p>
+      </div>
+
+      <div class="bloco">
+        <img src="foto10.jpeg">
+        <p>Ano novo na casa da vovo</p>
+      </div>
+
+      <div class="bloco">
+        <img src="foto11.jpeg">
+        <p>Te amo amor</p>
+      </div>
+
+      <div class="bloco">
+        <img src="foto12.jpeg">
+        <p>Primeira vez do meu amor comendo sushi... Resultado: ODIOU AKKAK</p>
+      </div>
+
+      <div class="bloco">
+        <img src="foto13.jpeg">
+        <p>Esta é epicaaaa amor, foto com o betinho... Você pegando ele no colo</p>
+      </div>
+
+      <div class="bloco">
+        <img src="foto14.jpeg">
+        <p>A gente e o betinho, que familia mais linda</p>
+      </div>
+
+
+      <div class="bloco">
+        <img src="foto22.jpeg">
+        <p>KKAKAKA te amooo </p>
+      </div>
+
+      <div class="bloco">
+        <img src="foto15.jpeg">
+        <p>Se hidratando, todo queimadinho</p>
+      </div>
+
+      <div class="bloco">
+        <img src="foto16.jpeg">
+        <p>A gente fofinhos </p>
+      </div>
+
+      <div class="bloco">
+        <img src="foto18.jpeg">
+        <p>No meu aniver, amo você</p>
+      </div>
+
+      <div class="bloco">
+        <img src="foto19.jpeg">
+        <p>Você lindinho</p>
+      </div>
+
+      <div class="bloco">
+        <img src="foto20.jpeg">
+        <p>A gente na escolaaa</p>
+      </div>
+
+      <div class="bloco">
+        <img src="foto21.jpeg">
+        <p>Cortando o peixinho para a namorada comer.. Resultado:não comeu</p>
+      </div>
+
+
+      <div class="bloco">
+        <img src="foto23.jpeg">
+        <p>A gente fofinhos comendo felizes</p>
+      </div>
+
+      <div class="bloco">
+        <img src="foto24.jpeg">
+        <p>Dia do aniver do amor da minha vida...</p>
+      </div>
+
+    </div>
+  </section>
+
+  <!-- MENSAGEM -->
+  <section class="mensagem">
+    <h2>💌</h2>
+    <p> Eu TeAMO muito meu benzinho, quero sempre estar ao seu lado, você é um menino de ouro amor, Tudo que eu sempre pedi pra Deus.
+  </section>
+
+  <!-- FINAL -->
+  <section class="final">
+    <h2>Com amor... Sua namorada, kamilly, kamy... AMOR DA SUA VIDA</h2>
+  </section>
+
+</div>
+
+<script>
+function iniciar() {
+  document.querySelector(".start-screen").style.display = "none";
+  document.querySelector(".conteudo").style.display = "block";
+  document.getElementById("musica").play();
+
+  criarCoracoes();
+}
+
+// corações
+
+function criarCoracoes() {
+  setInterval(() => {
+    const coracao = document.createElement("div");
+    coracao.classList.add("coracao");
+    coracao.innerHTML = "♡";
+
+    coracao.style.left = Math.random() * 100 + "vw";
+    coracao.style.animationDuration = (Math.random() * 3 + 2) + "s";
+
+    document.body.appendChild(coracao);
+
+    setTimeout(() => coracao.remove(), 5000);
+  }, 300);
+}
+</script>
+
+</body>
+</html>
